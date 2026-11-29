@@ -7,7 +7,7 @@
 
 ## 1. Overview
 
-MCM (Membership and Certification Management) is an enterprise software platform developed by Multisims Technologies Ltd. to provide digital membership administration, certification management and verification services to independent organisations.
+MCM (Membership Certification Management and Verification ) is an enterprise software platform developed by Multisims Technologies Ltd. to provide digital membership administration, certification management and verification services to independent organisations.
 
 The platform adopts a subscription-based organisational licensing model, enabling multiple organisations to operate within a centrally administered enterprise environment while maintaining their respective organisational data and administrative boundaries.
 
@@ -26,13 +26,12 @@ The platform adopts a subscription-based organisational licensing model, enablin
 
 MCM is designed around a multi-tenant enterprise architecture.
 
-The central platform manages organisational onboarding, subscription entitlements and provisioning. Each subscribed organisation receives an organisation-specific operating environment with functionality determined by its applicable subscription.
+The central platform manages organisational onboarding, subscription entitlements and provisioning. Each subscribed organisation receives an organisation-specific operating environment with functionality determined by its applicable subscription plans.
 
-## 4. Organisational Implementation
+## 4. Organisational Implementation Case Study
 
-NAPPMED (National Association of Patent Medicine and Proprietary Dealers in Nigeria) is an example of an independent organisation being onboarded within the MCM commercial and organisational model.
+Our largest client, NAPPMED (National Association of Patent Medicine and Proprietary Dealers in Nigeria) is an example of an independent organisation being onboarded within the MCM commercial and organisational model. 
 
-Its membership management operations are intended to operate within its designated organisational environment, subject to the applicable subscription and integration arrangements.
 
 ## 5. Technology Stack
 
